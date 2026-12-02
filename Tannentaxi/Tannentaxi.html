@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="format-detection" content="telephone=no">
+<title>Tannentaxi – Weihnachtsbaum-Lieferung Soltau</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,600&family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--green:#0f3a26;--green2:#1f5c3c;--dark:#0a2a1b;--gold:#d4a94f;--gold2:#e8c46e;--cream:#f6efe1;--red:#a3242c}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-snap-type:y proximity}
+body{font-family:Lato,Arial,sans-serif;color:var(--cream);background:var(--dark);line-height:1.6}
+a{color:inherit;text-decoration:none}
+section{min-height:100vh;scroll-snap-align:start;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:70px 22px;position:relative;overflow:hidden}
+.g1{background:radial-gradient(circle at 50% 30%,var(--green2),var(--green) 60%,var(--dark))}
+.g2{background:var(--cream);color:var(--green)}
+.g3{background:linear-gradient(160deg,var(--green),var(--dark))}
+.snow{position:absolute;inset:0;pointer-events:none;opacity:.3;background-image:radial-gradient(circle,#fff 1.5px,transparent 2px),radial-gradient(circle,#fff 1px,transparent 1.5px);background-size:70px 70px,40px 40px;background-position:0 0,20px 25px;animation:fall 20s linear infinite}
+@keyframes fall{to{background-position:0 700px,20px 425px}}
+section>*{position:relative}
+.wrap{max-width:760px;width:100%}
+.kicker{letter-spacing:4px;text-transform:uppercase;font-size:13px;color:var(--gold);font-weight:700}
+h1{font-family:'Playfair Display',serif;font-weight:800;font-size:clamp(52px,13vw,110px);line-height:1;color:var(--gold2);text-shadow:0 6px 20px rgba(0,0,0,.4);margin:10px 0}
+h2{font-family:'Playfair Display',serif;font-size:clamp(30px,6vw,46px);line-height:1.2;margin-bottom:14px}
+.g1 h2,.g3 h2{color:var(--gold2)}
+.tag{font-family:'Playfair Display',serif;font-style:italic;font-size:clamp(22px,4.5vw,32px)}
+.lead{font-size:18px;max-width:560px;margin:14px auto 0;opacity:.95}
+.lead b{color:var(--gold2)}
+.g2 .lead b{color:var(--red)}
+.badge{display:inline-block;margin-top:20px;border:2px solid var(--gold);border-radius:40px;padding:8px 22px;font-weight:900;color:var(--gold2);background:rgba(0,0,0,.2)}
+.car{width:min(320px,80vw);margin:22px auto 6px;display:block}
+.car .wheel{transform-box:fill-box;transform-origin:center;animation:spin 2s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.drive{animation:drive 3s ease-in-out infinite alternate}
+@keyframes drive{from{transform:translateX(-8px)}to{transform:translateX(8px)}}
+.btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:24px}
+.btn{display:inline-block;padding:14px 26px;border-radius:40px;font-weight:900;font-size:16px;transition:transform .2s}
+.btn:active{transform:scale(.96)}
+.gold{background:var(--gold);color:var(--green)}
+.ghost{border:2px solid var(--gold);color:var(--gold2)}
+.g2 .ghost{color:var(--green)}
+.next{margin-top:34px;display:inline-flex;flex-direction:column;align-items:center;gap:4px;font-size:13px;letter-spacing:2px;text-transform:uppercase;color:var(--gold);cursor:pointer}
+.next svg{width:26px;height:26px;animation:bob 1.6s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(6px)}}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:26px;text-align:center}
+.card{border:2px solid rgba(212,169,79,.5);border-radius:18px;padding:24px 18px;background:rgba(0,0,0,.18)}
+.g2 .card{background:#fff;border-color:var(--gold);box-shadow:0 8px 24px rgba(15,58,38,.1)}
+.num{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:50%;background:var(--gold);color:var(--green);font-weight:900;font-size:18px;margin-bottom:10px}
+.card h3{font-family:'Playfair Display',serif;font-size:22px;color:var(--gold2)}
+.g2 .card h3{color:var(--green)}
+.card p{font-size:15px;margin-top:4px;opacity:.9}
+.trunk{width:min(300px,75vw);margin:10px auto 0;display:block}
+.prices{display:flex;margin-top:24px;background:#fff;border-radius:20px;box-shadow:0 10px 30px rgba(15,58,38,.15);overflow:hidden}
+.price{flex:1;padding:24px 8px}
+.price+.price{border-left:2px solid var(--gold)}
+.eur{font-family:'Playfair Display',serif;font-weight:800;font-size:clamp(38px,9vw,56px);color:var(--red);line-height:1}
+.size{font-weight:700;margin-top:6px}
+.extra{margin-top:18px;font-size:17px}
+.extra b{color:var(--red)}
+.note{font-size:14px;opacity:.8;margin-top:10px}
+.places{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:22px}
+.places span{border:2px solid var(--gold);border-radius:30px;padding:8px 18px;font-weight:700}
+.iban{margin:24px auto 0;background:rgba(0,0,0,.25);border:2px solid var(--gold);border-radius:18px;padding:22px;max-width:520px;text-align:left}
+.iban dt{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--gold)}
+.iban dd{font-size:18px;font-weight:700;margin-bottom:12px;word-break:break-word}
+.iban dd.code{font-family:'Courier New',monospace;font-size:20px;letter-spacing:1px;color:var(--gold2)}
+.copy{background:var(--gold);color:var(--green);border:0;border-radius:30px;padding:10px 20px;font-weight:900;font-size:15px;cursor:pointer;width:100%}
+.tel{font-weight:900;font-size:clamp(34px,8vw,54px);color:var(--gold2);display:block;margin-top:8px}
+.team{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:24px}
+.person{border:2px solid rgba(212,169,79,.5);border-radius:18px;padding:18px 26px;min-width:220px}
+.avatar{width:58px;height:58px;border-radius:50%;background:var(--gold);color:var(--green);font-family:'Playfair Display',serif;font-weight:800;font-size:24px;display:flex;align-items:center;justify-content:center;margin:0 auto 8px}
+.person b{display:block;font-size:18px}
+.person span{font-size:15px;opacity:.85}
+footer{text-align:center;padding:26px;font-size:13px;color:var(--gold);background:var(--dark)}
+.reveal{opacity:0;transform:translateY(40px);transition:opacity .9s ease,transform .9s ease}
+.reveal.show{opacity:1;transform:none}
+.d1{transition-delay:.15s}.d2{transition-delay:.3s}.d3{transition-delay:.45s}
+</style>
+</head>
+<body>
+
+<section class="g1" id="start">
+<div class="snow"></div>
+<div class="wrap">
+<div class="kicker reveal">Lieferservice · Soltau &amp; Umgebung</div>
+<h1 class="reveal d1">Tannentaxi</h1>
+<div class="tag reveal d2">Der Baum fährt Taxi. Sie nicht.</div>
+<svg class="car reveal d3" viewBox="0 0 200 110"><g class="drive">
+<polygon points="26,26 142,10 142,40" fill="#2f8a57"/><polygon points="40,25 142,16 142,34" fill="#1d6b42"/>
+<rect x="142" y="21" width="16" height="8" rx="2" fill="#8a5a2b"/>
+<g stroke="#d4a94f" stroke-width="2.5"><line x1="72" y1="12" x2="72" y2="44"/><line x1="112" y1="8" x2="112" y2="44"/></g>
+<path d="M14,90 L14,72 Q16,62 28,60 L58,57 L76,45 Q80,42 88,42 L128,42 Q136,42 142,47 L158,57 L178,61 Q188,63 188,74 L188,90 Z" fill="#d4a94f"/>
+<path d="M66,57 L80,47 L104,47 L104,57 Z M110,47 L130,47 L144,57 L110,57 Z" fill="#0f3a26" opacity=".85"/>
+<rect x="178" y="68" width="8" height="5" rx="2" fill="#fff6c8"/>
+<g class="wheel"><circle cx="52" cy="90" r="14" fill="#0a2a1b"/><circle cx="52" cy="90" r="5" fill="#d4a94f"/><rect x="51" y="78" width="2" height="24" fill="#d4a94f" opacity=".5"/></g>
+<g class="wheel"><circle cx="152" cy="90" r="14" fill="#0a2a1b"/><circle cx="152" cy="90" r="5" fill="#d4a94f"/><rect x="151" y="78" width="2" height="24" fill="#d4a94f" opacity=".5"/></g>
+</g></svg>
+<p class="lead reveal">Sie kaufen den Baum – <b>wir bringen ihn noch am selben Tag</b> bis vor Ihre Haustür.</p>
+<div class="badge reveal">Für Sie da ab 16 Uhr</div>
+<div class="btns reveal">
+<a class="btn gold" href="tel:015732562556">Jetzt anrufen</a>
+<a class="btn ghost" href="https://wa.me/4915732562556">WhatsApp</a>
+</div>
+<a class="next reveal" href="#kofferraum">Weiter<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></a>
+</div>
+</section>
+
+<section class="g2" id="kofferraum">
+<div class="wrap">
+<div class="kicker reveal" style="color:var(--red)">Kennen Sie das?</div>
+<h2 class="reveal d1">Kofferraum voll? Der Baum passt nicht mehr rein?</h2>
+<svg class="trunk reveal d2" viewBox="0 0 200 120">
+<rect x="20" y="40" width="160" height="70" rx="10" fill="#0f3a26"/>
+<path d="M20,40 L40,8 L160,8 L180,40 Z" fill="#1f5c3c"/>
+<rect x="34" y="52" width="36" height="46" rx="4" fill="#d4a94f"/>
+<rect x="76" y="62" width="40" height="36" rx="4" fill="#a3242c"/>
+<rect x="122" y="48" width="44" height="50" rx="4" fill="#e8c46e"/>
+<path d="M44,52 Q52,40 60,52" fill="none" stroke="#0a2a1b" stroke-width="3"/>
+<path d="M130,48 Q144,34 158,48" fill="none" stroke="#0a2a1b" stroke-width="3"/>
+<g fill="#2f8a57"><polygon points="96,-10 80,30 112,30" transform="translate(0,22) rotate(-25 96 10)"/></g>
+</svg>
+<p class="lead reveal d3">Der Wocheneinkauf ist drin, die Kinder sitzen hinten – und jetzt noch ein Baum? <b>Kein Problem, wir sind zur Stelle</b> und liefern ihn direkt zu Ihnen nach Hause.</p>
+<a class="next reveal" href="#ablauf">Wie das geht<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></a>
+</div>
+</section>
+
+<section class="g3" id="ablauf">
+<div class="snow"></div>
+<div class="wrap">
+<div class="kicker reveal">So einfach geht's</div>
+<h2 class="reveal d1">In drei Schritten zum Baum</h2>
+<div class="cards">
+<div class="card reveal d1"><div class="num">1</div><h3>Baum kaufen</h3><p>Ganz normal am Verkaufsstand Ihrer Wahl.</p></div>
+<div class="card reveal d2"><div class="num">2</div><h3>Uns anrufen</h3><p>Am Kauftag ab 16 Uhr – wir holen den Baum am Stand ab.</p></div>
+<div class="card reveal d3"><div class="num">3</div><h3>Zurücklehnen</h3><p>Lieferung noch am selben Tag bis vor Ihre Tür.</p></div>
+</div>
+<a class="next reveal" href="#kaufservice">Noch bequemer<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></a>
+</div>
+</section>
+
+<section class="g2" id="kaufservice">
+<div class="wrap">
+<div class="kicker reveal" style="color:var(--red)">Neu: Baumkauf-Service</div>
+<h2 class="reveal d1">Keine Zeit? Wir kaufen Ihren Baum für Sie.</h2>
+<p class="lead reveal d2">Auf Wunsch suchen wir Ihren Baum vor Ort aus – <b>genau nach Ihren Vorstellungen</b>.</p>
+<div class="cards">
+<div class="card reveal d1"><div class="num">1</div><h3>Absprechen</h3><p>Am Telefon klären wir Größe, Sorte, Form und Ihr Budget.</p></div>
+<div class="card reveal d2"><div class="num">2</div><h3>Aussuchen</h3><p>Wir wählen den passenden Baum und kaufen ihn für Sie.</p></div>
+<div class="card reveal d3"><div class="num">3</div><h3>Liefern</h3><p>Ihr Baum kommt am selben Tag direkt zu Ihnen.</p></div>
+</div>
+<p class="note reveal">Den Baumpreis strecken wir für Sie vor. Bei der Lieferung zahlen Sie uns den Baumpreis zurück, plus den normalen Lieferpreis.</p>
+<a class="next reveal" href="#preise">Preise<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></a>
+</div>
+</section>
+
+<section class="g2" id="preise" style="background:#efe5d2">
+<div class="wrap">
+<div class="kicker reveal" style="color:var(--red)">Faire Festpreise</div>
+<h2 class="reveal d1">Unsere Lieferpreise</h2>
+<div class="prices reveal d2">
+<div class="price"><div class="eur">15 €</div><div class="size">bis 1,50 m</div></div>
+<div class="price"><div class="eur">20 €</div><div class="size">bis 2 m</div></div>
+<div class="price"><div class="eur">25 €</div><div class="size">über 2 m</div></div>
+</div>
+<p class="extra reveal d3">Extra: Wir stellen Ihren Baum im Ständer auf – <b>nur +5 €</b></p>
+<a class="next reveal" href="#orte">Wo wir hinkommen<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></a>
+</div>
+</section>
+
+<section class="g1" id="orte">
+<div class="snow"></div>
+<div class="wrap">
+<div class="kicker reveal">Soltau &amp; Umgebung</div>
+<h2 class="reveal d1">Egal wo Sie kaufen – wir kommen hin.</h2>
+<p class="lead reveal d2">Überall in Soltau und Umgebung, wo es Weihnachtsbäume gibt, holen wir Ihren Baum ab.</p>
+<div class="places reveal d3"><span>Supermarkt</span><span>Baumarkt</span><span>Hofverkauf</span><span>Stand im Dorf</span></div>
+<a class="next reveal" href="#bezahlen">Bezahlen<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></a>
+</div>
+</section>
+
+<section class="g3" id="bezahlen">
+<div class="wrap">
+<div class="kicker reveal">Bezahlung</div>
+<h2 class="reveal d1">Bar oder per Überweisung</h2>
+<p class="lead reveal d2">Zahlen Sie einfach bar bei der Lieferung oder bequem per Überweisung.</p>
+<dl class="iban reveal d3">
+<dt>Empfänger</dt><dd>Jonathan Reisewitz</dd>
+<dt>IBAN</dt><dd class="code" id="iban">DE96 2585 1660 0055 3830 12</dd>
+<dt>Verwendungszweck (optional)</dt><dd>Tannentaxi</dd>
+<button class="copy" id="copyBtn">IBAN kopieren</button>
+</dl>
+<a class="next reveal" href="#kontakt">Kontakt<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></a>
+</div>
+</section>
+
+<section class="g1" id="kontakt">
+<div class="snow"></div>
+<div class="wrap">
+<div class="kicker reveal">Wir freuen uns auf Sie</div>
+<h2 class="reveal d1">Baum gekauft? Rufen Sie an!</h2>
+<div class="badge reveal d2">Erreichbar ab 16 Uhr</div>
+<a class="tel reveal d2" href="tel:015732562556">01573 256 2556</a>
+<div class="btns reveal d3">
+<a class="btn gold" href="tel:015732562556">Anrufen</a>
+<a class="btn ghost" href="https://wa.me/4915732562556">WhatsApp</a>
+<a class="btn ghost" href="mailto:reisewitz.jonathan@icloud.com">E-Mail</a>
+</div>
+<div class="team">
+<div class="person reveal d1"><div class="avatar">J</div><b>Jonathan Reisewitz</b><span>01573 256 2556</span></div>
+<div class="person reveal d2"><div class="avatar">J</div><b>Jakob Weber</b><span>0151 2027 9334</span></div>
+</div>
+<p class="note reveal">reisewitz.jonathan@icloud.com</p>
+</div>
+</section>
+
+<footer>Tannentaxi · Jonathan Reisewitz &amp; Jakob Weber · Soltau · Frohe Weihnachten!</footer>
+
+<script>
+var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){x.target.classList.add('show');io.unobserve(x.target)}})},{threshold:.15});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+document.getElementById('copyBtn').addEventListener('click',function(){
+var b=this,t='DE96258516600055383012';
+function ok(){b.textContent='Kopiert ✓';setTimeout(function(){b.textContent='IBAN kopieren'},2000)}
+try{navigator.clipboard.writeText(t).then(ok,function(){prompt('IBAN:',t)})}catch(e){prompt('IBAN:',t)}
+});
+</script>
+</body>
+</html>
